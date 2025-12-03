@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="teacher">
+    <select id="selectAll" resultType="com.xzit.model.Teacher">
+        select avg(sal) as 吉林员工平均工资 from teacher where addr like '吉林省%';
+    </select>
+    <insert id="insertObject" parameterType="com.xzit.model.Teacher">
+        insert into teacher values (null,#{name},#{age},#{gender});
+    </insert>
+    <update id="updateObject" parameterType="com.xzit.model.Teacher">
+        UPDATE teacher SET job = '销售经理' WHERE age > 30 AND job = '销售员';
+    </update>
+    <select id="selectList" resultType="com.xzit.model.Teacher">
+        select avg(sal) as 吉林员工平均工资 from teacher where addr like '吉林省%';
+    </select>
+    <delete id="deleteObject" parameterType="com.xzit.model.Teacher">
+        delete from teacher where age > 35
+    </delete>
+</mapper>
