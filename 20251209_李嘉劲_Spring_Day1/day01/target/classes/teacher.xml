@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <class>com.demo.task1.Teacher</class>
+    <properties>
+        <property name="name" value="张老师"/>
+        <property name="addr" value="北京市海淀区"/>
+    </properties>
+</config>

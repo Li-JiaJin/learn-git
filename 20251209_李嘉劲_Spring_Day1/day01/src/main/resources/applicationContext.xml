@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student" class="com.demo.task2.Student">
+        <property name="id" value="S001"/>
+        <property name="name" value="李四"/>
+        <property name="age" value="20"/>
+    </bean>
+
+    <bean id="studentDao" class="com.demo.task2.StudentDaoImpl1"/>
+
+    <bean id="studentService" class="com.demo.task2.StudentService">
+        <property name="studentDao" ref="studentDao"/>
+    </bean>
+
+</beans>
